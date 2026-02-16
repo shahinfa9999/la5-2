@@ -1,0 +1,11 @@
+# build outputs
+test
+*.o
+*.out
+
+# macOS
+.DS_Store
+
+# editor junk
+.vscode/
+.idea/
