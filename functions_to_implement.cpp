@@ -12,8 +12,8 @@ Description: This file contains the function chosen to implent for the week 5 le
 // Splits a single string on separator into a vector of strings
 std::vector<std::string> Split(std::string whole, std::string separator){
 	std::vector<std::string> res;
-	int start = 0;
-	int end = whole.find(separator);
+	std::string::size_type start = 0;
+	std::string::size_type end = whole.find(separator);
 	while(end != std::string::npos)
 	{
 		res.push_back(whole.substr(start, end-start));
@@ -28,7 +28,7 @@ std::vector<std::string> Split(std::string whole, std::string separator){
 // takes two strings and returns a new string that is the result of removing all occurrences of s2 from s1.
 std::string RemoveAllSubstrings(std::string s1, std::string s2){
 	std::string res = s1;
-	int start = res.find(s2);
+	std::string::size_type start = res.find(s2);
 	while(start != std::string::npos)
 	{
 		res.erase(start, s2.size());
